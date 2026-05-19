@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TaskFlow To-Do Manager</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="todo-container">
+
+  <div class="top-bar">
+
+    <div>
+      <h1>TaskFlow To-Do Manager</h1>
+
+      <p>
+        Add tasks, track progress and manage your work.
+      </p>
+    </div>
+
+    <a href="index.html">
+      <button class="back-btn">
+        Back To Home
+      </button>
+    </a>
+
+  </div>
+
+  <!-- Stats -->
+
+  <div class="stats">
+
+    <div class="stat-card">
+
+      <h3>Total Tasks</h3>
+
+      <h1 id="totalTasks">0</h1>
+
+    </div>
+
+    <div class="stat-card">
+
+      <h3>Completed</h3>
+
+      <h1 id="completedTasks">0</h1>
+
+    </div>
+
+    <div class="stat-card">
+
+      <h3>Pending</h3>
+
+      <h1 id="pendingTasks">0</h1>
+
+    </div>
+
+  </div>
+
+  <!-- Add Task -->
+
+  <div class="task-area">
+
+    <div class="add-task">
+
+      <h2>Add New Task</h2>
+
+      <div class="task-inputs">
+
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="Enter your task"
+        >
+
+        <select id="priority">
+
+          <option>High Priority</option>
+
+          <option selected>
+            Medium Priority
+          </option>
+
+          <option>Low Priority</option>
+
+        </select>
+
+        <button onclick="addTask()">
+          Add Task
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- Filter -->
+
+    <div class="filter-box">
+
+      <h2>Filter Tasks</h2>
+
+      <select id="filter" onchange="filterTasks()">
+
+        <option value="all">
+          All Tasks
+        </option>
+
+        <option value="completed">
+          Completed
+        </option>
+
+        <option value="pending">
+          Pending
+        </option>
+
+      </select>
+
+      <button onclick="clearCompleted()">
+        Clear Completed
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- Task List -->
+
+  <div class="task-list-box">
+
+    <div class="task-head">
+
+      <h2>Your Tasks</h2>
+
+      <p>Track your daily tasks</p>
+
+    </div>
+
+    <ul id="taskList"></ul>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

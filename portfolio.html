@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+  name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Portfolio Website</title>
+
+  <style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#eef3f9;
+  color:#222;
+}
+
+/* HEADER */
+
+header{
+  background:#0f766e;
+  color:white;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:20px 10%;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+  height:70vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+
+  background:
+  linear-gradient(to right,
+  #0f766e,
+  #14b8a6);
+
+  color:white;
+
+  text-align:center;
+}
+
+.hero h2{
+  font-size:55px;
+}
+
+.hero p{
+  margin-top:20px;
+  font-size:22px;
+}
+
+/* SECTION */
+
+section{
+  padding:70px 10%;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:40px;
+  font-size:40px;
+}
+
+/* CARDS */
+
+.card-grid{
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(250px,1fr));
+
+  gap:25px;
+}
+
+.card{
+  background:white;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  text-align:center;
+
+  box-shadow:
+  0 0 10px rgba(0,0,0,0.08);
+}
+
+/* ABOUT */
+
+.about{
+  text-align:center;
+  line-height:1.8;
+}
+
+/* PROJECTS */
+
+.project-box{
+  background:white;
+
+  padding:25px;
+
+  border-radius:20px;
+
+  margin-top:20px;
+
+  box-shadow:
+  0 0 10px rgba(0,0,0,0.08);
+}
+
+/* TASK HUB */
+
+.task-grid{
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(220px,1fr));
+
+  gap:20px;
+}
+
+.task-card{
+  background:white;
+
+  padding:25px;
+
+  border-radius:20px;
+
+  text-align:center;
+
+  box-shadow:
+  0 0 10px rgba(0,0,0,0.08);
+}
+
+/* BUTTON */
+
+.btn{
+  padding:12px 25px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:#0f766e;
+
+  color:white;
+
+  cursor:pointer;
+
+  margin-top:20px;
+}
+
+/* FOOTER */
+
+footer{
+  background:#0f766e;
+  color:white;
+
+  text-align:center;
+
+  padding:40px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  header{
+    flex-direction:column;
+  }
+
+  nav{
+    margin-top:15px;
+  }
+
+  nav a{
+    display:inline-block;
+    margin:10px;
+  }
+
+  .hero h2{
+    font-size:38px;
+  }
+
+}
+
+  </style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+  <h1>
+    Personal Portfolio
+  </h1>
+
+  <nav>
+
+    <a href="index.html">
+      Home
+    </a>
+
+    <a href="#about">
+      About
+    </a>
+
+    <a href="#skills">
+      Skills
+    </a>
+
+    <a href="#projects">
+      Projects
+    </a>
+
+    <a href="#taskhub">
+      Task Hub
+    </a>
+
+  </nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+  <h2>
+    Frontend Web Developer
+  </h2>
+
+  <p>
+    Building Modern Responsive Websites
+  </p>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+  <h2 class="section-title">
+    About Me
+  </h2>
+
+  <div class="about">
+
+    <p>
+
+      I am a passionate frontend web
+      developer learning modern web
+      technologies and building real-world
+      projects using HTML CSS and JavaScript.
+
+    </p>
+
+  </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+  <h2 class="section-title">
+    Skills
+  </h2>
+
+  <div class="card-grid">
+
+    <div class="card">
+      HTML5
+    </div>
+
+    <div class="card">
+      CSS3
+    </div>
+
+    <div class="card">
+      JavaScript
+    </div>
+
+    <div class="card">
+      Responsive Design
+    </div>
+
+  </div>
+
+</section>
+
+<!-- STRENGTH -->
+
+<section>
+
+  <h2 class="section-title">
+    Strengths
+  </h2>
+
+  <div class="card-grid">
+
+    <div class="card">
+      Quick Learner
+    </div>
+
+    <div class="card">
+      Problem Solving
+    </div>
+
+    <div class="card">
+      Team Collaboration
+    </div>
+
+    <div class="card">
+      Creative Thinking
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+  <h2 class="section-title">
+    Project Approaches
+  </h2>
+
+  <div class="project-box">
+
+    <h2>
+      Clean UI Design
+    </h2>
+
+    <p>
+
+      Focused on responsive layouts,
+      interactive design and smooth user
+      experience across devices.
+
+    </p>
+
+  </div>
+
+  <div class="project-box">
+
+    <h2>
+      Real World Projects
+    </h2>
+
+    <p>
+
+      Built frontend projects like
+      To-Do Manager and Product Listing
+      Website.
+
+    </p>
+
+  </div>
+
+</section>
+
+<!-- TASK HUB -->
+
+<section id="taskhub">
+
+  <h2 class="section-title">
+    Task Hub
+  </h2>
+
+  <div class="task-grid">
+
+    <div class="task-card">
+
+      <h2>
+        Portfolio Website
+      </h2>
+
+      <button
+      class="btn"
+onclick="window.location.href='portfolio.html'">
+
+        Open
+
+      </button>
+
+    </div>
+
+    <div class="task-card">
+
+      <h2>
+        To-Do App
+      </h2>
+
+      <button
+      class="btn"
+onclick="window.location.href='todo.html'">
+
+        Open
+
+      </button>
+
+    </div>
+
+    <div class="task-card">
+
+      <h2>
+        Product Listing
+      </h2>
+
+      <button
+      class="btn"
+onclick="window.location.href='products.html'">
+
+        Open
+
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <h2>
+    Personal Portfolio Website
+  </h2>
+
+  <p>
+    Built using HTML CSS and JavaScript
+  </p>
+
+</footer>
+
+</body>
+</html>
